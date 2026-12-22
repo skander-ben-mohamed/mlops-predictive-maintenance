@@ -134,3 +134,24 @@ The test results must not be used to optimize the model further.
 - Docker containerization.
 - Continuous integration and image publishing.
 - Kubernetes deployment.
+
+## 11. MLflow experiment tracking
+
+The notebook experiments were reproduced using automated Python
+training scripts and an MLflow tracking server.
+
+Four model configurations were tracked with their parameters,
+validation metrics, confusion matrices, and trained estimators.
+
+The optimized Gradient Boosting configuration reproduced the
+notebook's final test results.
+
+Model serialization was verified by reloading the logged
+estimator and comparing its predictions and probabilities.
+
+Training runs are grouped using a unique batch identifier.
+Model selection is automated using validation Average Precision
+and F2-score.
+
+Automatic logging was also investigated in a separate experiment
+to understand the differences between manual and automatic tracking.
