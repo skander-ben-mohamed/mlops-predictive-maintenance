@@ -1,0 +1,21 @@
+# Python virtual environments
+.venv/
+venv/
+
+# Python and notebook caches
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Local MLflow storage
+mlruns/
+mlartifacts/
+mlflow.db
+mlflow.db-*
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+kaggle.json
