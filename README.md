@@ -78,11 +78,41 @@ in the reserved test dataset.
 Detailed experiment reflections are available in
 [docs/REFLEXION.md](docs/REFLEXION.md).
 
+## MLflow Experiment Tracking
+
+The project uses MLflow to track machine learning experiments.
+
+### Start the tracking server
+mlflow server \
+    --host 127.0.0.1 \
+    --port 5000 \
+    --backend-store-uri sqlite:///mlflow.db \
+    --serve-artifacts \
+    --artifacts-destination ./mlartifacts \
+    --workers 1
+
+### Training scripts
+
+- `training/data_preparation.py`: reproducible dataset splitting.
+- `training/train_mlflow.py`: manual experiment tracking.
+- `training/lire_runs.py`: automated run comparison and model selection.
+- `training/train_autolog.py`: automatic experiment tracking demonstration.
+
+The main experiment contains four configurations. Model selection
+uses validation Average Precision, followed by validation F2-score.
+
+The selected model includes preprocessing, Gradient Boosting,
+and the optimized classification threshold of 0.22.
+
+SQLite stores experiment metadata, while the local artifact
+directory stores trained models and evaluation artifacts.
+
 ## Current stage
 
-The machine learning phase is complete.
+The machine learning and MLflow experiment-tracking phases
+are complete.
 
-Gradient Boosting with an optimized classification threshold
-of 0.22 has been selected and evaluated on the reserved test dataset.
+The selected Gradient Boosting model has been logged and
+successfully reloaded with consistent predictions.
 
-The next stage is automated experiment tracking with MLflow.
+The next stage is model registration and version management.
