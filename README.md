@@ -38,5 +38,8 @@ at the recorded observation.
 
 ## Current stage
 
-The modeling environment is configured, and the original dataset has
-been loaded successfully in the exploration notebook.
+Data exploration and analysis are complete. The dataset has been
+validated, six input features have been selected, and stratified
+training, validation, and test sets have been defined.
+
+The next stage is preprocessing and model comparison.
