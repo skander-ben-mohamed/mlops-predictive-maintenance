@@ -10,6 +10,12 @@ The project uses the AI4I 2020 Predictive Maintenance dataset.
 Source:
 [AI4I 2020 on Kaggle](https://www.kaggle.com/datasets/stephanmatzka/predictive-maintenance-dataset-ai4i-2020)
 
+- Author: Stephan Matzka
+- Kaggle dataset version: 2
+- Local file: `data/ai4i2020.csv`
+- Dataset license: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+- The original CSV is used without modification.
+
 The dataset is synthetic. Its target indicates whether a failure occurs
 at the recorded observation.
 
@@ -32,4 +38,5 @@ at the recorded observation.
 
 ## Current stage
 
-Project initialization.
+The modeling environment is configured, and the original dataset has
+been loaded successfully in the exploration notebook.
